@@ -8,7 +8,7 @@ This project analyses monthly rainfall for Nairobi, Nakuru, Kisumu, Mombasa and 
 2. Install the dependency with `pip install -r requirements.txt` if running locally.
 3. Choose **Runtime → Run all** (Colab) or **Kernel → Restart & Run All** (Jupyter).
 
-[Open in Google Colab](https://colab.research.google.com/github/PAULINE-MOSE/plp-da-a2-rainfall-advisory/blob/main/rainfall_analysis.ipynb)
+[Open in Google Colab](https://colab.research.google.com/drive/1-UnC6dMLm3BJWz3L39jnwV0UrUAZlKfx?usp=sharing)
 
 ## Planting Advisory
 - Plant in April-May in Nairobi (395 mm), Nakuru (265 mm), Kisumu (420 mm) and Mombasa (390 mm), the two consecutive months with the highest combined rainfall in each county.
